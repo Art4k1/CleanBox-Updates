@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "downloadUrl": "https://github.com/Art4k1/CleanBox-Updates/releases/download/v1.0.0/CleanBox-App.zip",
-  "sha256": "22970202002558229e01cc37dc2b5ed7c4797e07b14670bb64959b5900689214",
+  "sha256": "<длинная строка из 64 символов>",
   "mandatory": false,
   "releaseNotes": "Первая версия CleanBox."
 }
